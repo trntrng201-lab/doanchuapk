@@ -1,0 +1,10 @@
+{
+  "appId": "com.doanchu.live",
+  "appName": "Đoán Chữ Live",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true,
+    "allowNavigation": ["*"]
+  }
+}
